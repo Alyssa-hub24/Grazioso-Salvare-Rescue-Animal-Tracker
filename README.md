@@ -1,10 +1,10 @@
 # Grazioso-Salvare-Rescue-Animal-Tracker
 A Java program that tracks, searches, and lists each rescue animal and updates their animal profiles.
 
-**[View Main Application & Workflow Logic (`Driver.java`)](./Driver.java)**
-**[View Monkey Subclass & Attributes (`Monkey.java`)](./Monkey.java)**
-**[View Dog Subclass (`Dog.java`)](./Dog.java)**
-**[View Base RescueAnimal Class (`RescueAnimal.java`)](./RescueAnimal.java)**
+- **[View Main Application & Workflow Logic (`Driver.java`)](./Driver.java)**
+- **[View Monkey Subclass & Attributes (`Monkey.java`)](./Monkey.java)**
+- **[View Dog Subclass (`Dog.java`)](./Dog.java)**
+- **[View Base RescueAnimal Class (`RescueAnimal.java`)](./RescueAnimal.java)**
 
 **Project Summary**
 
